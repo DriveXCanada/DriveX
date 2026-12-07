@@ -103,12 +103,6 @@ nav .nav-cta:hover { border-color: var(--brand); }
 .facts li { padding-left: 22px; position: relative; color: #C9C9C9; font-size: 15px; }
 .facts li::before { content: ""; position: absolute; left: 2px; top: 8px; width: 8px; height: 8px; border-top: 2.5px solid var(--brand); border-right: 2.5px solid var(--brand); transform: rotate(45deg); }
 
-.project-feature { display: grid; grid-template-columns: 1fr 1.25fr; gap: 40px; align-items: center; margin-bottom: 24px; padding: 36px; }
-.project-feature h3 { font-size: 30px; }
-.shots { position: relative; padding-bottom: 32px; }
-.shots img { border-radius: 10px; border: 1px solid var(--line); }
-.shots .shot-phone { position: absolute; right: -8px; bottom: 0; width: 26%; border: 4px solid var(--ink); border-radius: 14px; }
-
 .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
 .project-cta { background: transparent; border-style: dashed; border-color: #3a3a3a; justify-content: center; }
 .project-cta .btn { align-self: flex-start; margin-top: 8px; }
@@ -132,7 +126,6 @@ nav .nav-cta:hover { border-color: var(--brand); }
 /* Responsive */
 @media (max-width: 960px) {
   .grid { grid-template-columns: repeat(2, 1fr); }
-  .project-feature { grid-template-columns: 1fr; padding: 28px; }
 }
 @media (max-width: 640px) {
   body { font-size: 16px; }
