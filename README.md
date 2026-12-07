@@ -4,8 +4,8 @@ The DriveX company site: who we are, the apps we've built, and how to reach us.
 Plain HTML and CSS with a zero-dependency Node server. No build step.
 
 ```
-public/          the site (index.html, styles.css, images, logos)
-brand/           brand guide and logo files (see brand/BRAND.md)
+public/          the site (index.html, styles.css, fonts, icons, logos, og.png)
+brand/           DriveX "Harbour Signal" brand kit: guide, logos, icons, tokens
 server.js        static server for Railway or any Node host
 railway.json     Railway start command and health check
 ```
@@ -31,5 +31,9 @@ Netlify or Cloudflare Pages by pointing them at the `public` folder.
 
 - **Projects** are the `<article class="project">` blocks in `public/index.html`.
   Copy one to add a project.
-- **Colours** are the CSS variables at the top of `public/styles.css`, matching `brand/BRAND.md`.
-- **Screenshots** go in `public/img/`. Keep them under ~200 KB (JPEG, about 1400px wide).
+- **Colours and fonts** are the `--dx-*` variables at the top of `public/styles.css`, copied from
+  `brand/tokens/tokens.css`. Follow `brand/BRAND.md` (60% cream/white, 30% navy, 10% lobster red).
+- **Fonts** (Fraunces and Archivo, SIL Open Font License) are served from `public/fonts/`, so the
+  site makes no requests to Google.
+- **Share image** is `public/og.png` (1200×630).
+- **Screenshots**, if you add any, go in `public/img/`. Keep them under ~200 KB.

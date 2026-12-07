@@ -1,0 +1,32 @@
+/* Tailwind CSS v4 — add after `@import "tailwindcss";` in globals.css
+   Gives you: bg-navy, text-lobster-600, border-sand, font-display, rounded-card, etc. */
+@import "./tokens.css";
+
+@theme {
+  --color-navy: #1B2E45;
+  --color-navy-900: #111E2E;
+  --color-navy-700: #26405F;
+  --color-navy-100: #E3E8EF;
+  --color-lobster: #C8452D;
+  --color-lobster-600: #A83A24;
+  --color-lobster-300: #F0A08C;
+  --color-lobster-100: #F8E1DA;
+  --color-coral: #D9533A;
+  --color-cream: #F6F1E7;
+  --color-sand: #E2D9C6;
+  --color-charcoal: #161616;
+  --color-slate: #4A5560;
+  --color-muted: #5E6670;
+  --color-success: #2F7D4F;
+  --color-warning: #B7791F;
+  --color-danger: #B3261E;
+
+  --font-display: var(--font-fraunces), Georgia, serif;
+  --font-sans: var(--font-archivo), system-ui, sans-serif;
+
+  --radius-tag: 4px;
+  --radius-card: 10px;
+  --radius-panel: 20px;
+
+  --shadow-card: 0 1px 2px rgb(22 22 22 / 0.06), 0 4px 16px rgb(27 46 69 / 0.08);
+}

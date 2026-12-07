@@ -1,0 +1,78 @@
+/* DriveX brand tokens — direction G "Harbour Signal"
+   Import once, globally (e.g. app/globals.css): @import "./tokens.css";
+   Font variables (--font-fraunces, --font-archivo) are set by next/font — see README. */
+
+:root {
+  /* ---- Brand palette ---- */
+  --dx-navy: #1B2E45;        /* Harbour Navy — primary ink, headers, tiles */
+  --dx-navy-900: #111E2E;
+  --dx-navy-700: #26405F;    /* hover on navy */
+  --dx-navy-100: #E3E8EF;
+
+  --dx-lobster: #C8452D;     /* Lobster — accent, primary buttons (white text) */
+  --dx-lobster-600: #A83A24; /* accent TEXT on cream/white, button hover */
+  --dx-lobster-300: #F0A08C; /* accent text on navy */
+  --dx-lobster-100: #F8E1DA; /* tinted backgrounds */
+  --dx-coral: #D9533A;       /* the X / bar on dark backgrounds only */
+
+  --dx-cream: #F6F1E7;       /* Sailcloth — warm page background */
+  --dx-sand: #E2D9C6;        /* borders, dividers on cream */
+  --dx-white: #FFFFFF;
+  --dx-charcoal: #161616;    /* body text on cream, dark UI */
+  --dx-slate: #4A5560;       /* secondary text */
+  --dx-muted: #5E6670;       /* captions, labels */
+
+  /* ---- Status (app UI only — never decorative) ---- */
+  --dx-success: #2F7D4F;
+  --dx-warning: #B7791F;
+  --dx-danger: #B3261E;
+  --dx-info: #26405F;
+
+  /* ---- Semantic roles (light theme) ---- */
+  --dx-bg: var(--dx-cream);
+  --dx-surface: var(--dx-white);
+  --dx-text: var(--dx-charcoal);
+  --dx-text-strong: var(--dx-navy);
+  --dx-text-muted: var(--dx-slate);
+  --dx-border: var(--dx-sand);
+  --dx-accent: var(--dx-lobster);
+  --dx-accent-text: var(--dx-lobster-600);
+  --dx-on-accent: var(--dx-white);
+  --dx-focus: var(--dx-lobster);
+
+  /* ---- Type ---- */
+  --dx-font-display: var(--font-fraunces, "Fraunces"), Georgia, "Times New Roman", serif;
+  --dx-font-sans: var(--font-archivo, "Archivo"), system-ui, -apple-system, "Segoe UI", sans-serif;
+  --dx-font-mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+
+  --dx-text-display: clamp(3rem, 6vw + 1rem, 4.5rem); /* 48–72px */
+  --dx-text-h1: clamp(2.25rem, 3vw + 1rem, 3rem);     /* 36–48px */
+  --dx-text-h2: 2.25rem;  /* 36 */
+  --dx-text-h3: 1.75rem;  /* 28 */
+  --dx-text-h4: 1.375rem; /* 22 */
+  --dx-text-lg: 1.125rem; /* 18 */
+  --dx-text-base: 1rem;   /* 16 */
+  --dx-text-sm: 0.875rem; /* 14 */
+  --dx-text-xs: 0.8125rem;/* 13 — caps labels with tracking */
+
+  /* ---- Shape & space ---- */
+  --dx-radius-sm: 4px;    /* inputs, tags, swatches */
+  --dx-radius-md: 10px;   /* cards */
+  --dx-radius-lg: 20px;   /* large panels */
+  --dx-radius-pill: 999px;/* marketing CTAs */
+  --dx-space-unit: 4px;   /* all spacing in multiples of 4 */
+  --dx-shadow-card: 0 1px 2px rgb(22 22 22 / 0.06), 0 4px 16px rgb(27 46 69 / 0.08);
+}
+
+/* Dark surfaces (app dark mode, footers, hero bands) */
+[data-theme="dark"], .dx-dark {
+  --dx-bg: var(--dx-navy-900);
+  --dx-surface: var(--dx-navy);
+  --dx-text: var(--dx-cream);
+  --dx-text-strong: var(--dx-white);
+  --dx-text-muted: #B9C2CE;
+  --dx-border: var(--dx-navy-700);
+  --dx-accent: var(--dx-lobster);
+  --dx-accent-text: var(--dx-lobster-300);
+  --dx-focus: var(--dx-lobster-300);
+}

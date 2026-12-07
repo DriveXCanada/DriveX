@@ -3,13 +3,21 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>DriveX — Software built for the work in front of you</title>
-  <meta name="description" content="DriveX builds practical web apps for Nova Scotia organizations: fleet tracking, food bank inventory, field operations, process serving and more.">
-  <meta name="theme-color" content="#111111">
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <meta property="og:title" content="DriveX">
-  <meta property="og:description" content="Practical web apps for the people doing the work. Built in Nova Scotia.">
+  <title>DriveX — Built to run. Built right here.</title>
+  <meta name="description" content="DriveX builds custom operations software for Nova Scotia businesses and non-profits: dispatch, fleet tracking, inventory, field work and bookings.">
+  <meta name="theme-color" content="#1B2E45">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+  <link rel="manifest" href="/icons/site.webmanifest">
+  <meta property="og:title" content="DriveX — Built to run. Built right here.">
+  <meta property="og:description" content="Software that fits the job. Custom apps for Nova Scotia businesses.">
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://drivexcanada.com/">
+  <meta property="og:image" content="https://drivexcanada.com/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/archivo-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
@@ -17,31 +25,32 @@
 
   <header class="site-header">
     <div class="wrap header-row">
-      <a class="brand" href="/" aria-label="DriveX home">
-        <img src="/mark.svg" alt="" width="36" height="36">
-        <span class="wordmark">DRIVE<span>X</span></span>
+      <a class="logo" href="/" aria-label="DriveX home">
+        <svg class="logo-mark" viewBox="0 0 200 200" aria-hidden="true"><rect width="200" height="200" rx="40" fill="#1B2E45"/><line x1="50" y1="50" x2="150" y2="150" stroke="#C8452D" stroke-width="26"/><line x1="50" y1="150" x2="132" y2="68" stroke="#F6F1E7" stroke-width="26"/><polygon points="164,36 114,54 146,86" fill="#F6F1E7"/></svg>
+        <span class="wordmark">Drive<span>X</span></span>
       </a>
       <nav aria-label="Main">
         <a href="#work">Work</a>
-        <a href="#approach">Approach</a>
-        <a href="#contact" class="nav-cta">Contact</a>
+        <a href="#approach">How we work</a>
+        <a href="#contact" class="nav-cta">Get in touch</a>
       </nav>
     </div>
   </header>
 
   <main id="main">
     <section class="hero">
+      <svg class="hero-glyph" viewBox="30 30 140 140" aria-hidden="true"><line x1="50" y1="50" x2="150" y2="150" stroke="#D9533A" stroke-width="26"/><line x1="50" y1="150" x2="132" y2="68" stroke="#F6F1E7" stroke-width="26"/><polygon points="164,36 114,54 146,86" fill="#F6F1E7"/></svg>
       <div class="wrap">
-        <p class="eyebrow">Built in Nova Scotia</p>
-        <h1>Software built for the work <span class="accent">in front of you.</span></h1>
-        <p class="lede">DriveX designs, builds and runs web apps for the people doing the job: on a tablet in a shuttle bus, at a repair shop counter, in a food bank, or in a field kitchen with no signal.</p>
-        <div class="hero-actions">
+        <p class="label">Custom software · Nova Scotia</p>
+        <h1>Built to run.<br><span>Built right here.</span></h1>
+        <p class="lede">DriveX builds software for businesses that run on spreadsheets, whiteboards and phone calls. We come see how you work, then build the app that fits it.</p>
+        <div class="actions">
           <a class="btn btn-primary" href="#work">See the work</a>
-          <a class="btn btn-ghost" href="#contact">Start a project</a>
+          <a class="btn btn-outline" href="#contact">Tell us about your job</a>
         </div>
         <dl class="stats">
-          <div><dt>5</dt><dd>apps built and shipped</dd></div>
-          <div><dt>1</dt><dd>team, idea to deploy</dd></div>
+          <div><dt>5</dt><dd>apps built and running</dd></div>
+          <div><dt>1</dt><dd>team, from first visit to launch</dd></div>
           <div><dt>0</dt><dd>per-seat licence fees</dd></div>
         </dl>
       </div>
@@ -50,93 +59,95 @@
     <section id="work" class="section">
       <div class="wrap">
         <header class="section-head">
-          <p class="eyebrow">Work</p>
-          <h2>What we've built</h2>
-          <p>Each one started as a real problem someone was solving with paper, a spreadsheet or a group chat.</p>
+          <p class="label">Work</p>
+          <h2>Software that fits the job.</h2>
+          <p>Each one started as a real problem someone was handling with paper, a spreadsheet or a group chat.</p>
         </header>
 
         <div class="grid">
-          <article class="project">
-            <p class="tag">Fleet · Transportation</p>
-            <h3>Fleet Driver &amp; Vehicle Tracker</h3>
-            <p>Built for a shuttle fleet operator: a tablet app for drivers (shift start, pre-trip inspection, trips, breaks, fuel and incidents, with an end-of-shift PDF) and a manager dashboard for the live fleet, staff, maintenance alerts and reports.</p>
-            <p class="stack">React · Express · Postgres</p>
-          </article>
-
-          <article class="project">
+          <article class="card">
             <p class="tag">Non-profit · Food security</p>
             <h3>VETS Canada Dartmouth Food Bank</h3>
-            <p>Inventory and client-visit management for a veterans' food bank. Volunteers run visits on a points budget with a live tracker, log donations with expiry dates and run stock counts. Managers get reports and expiry alerts.</p>
+            <p>Inventory and client visits for a veterans' food bank. Volunteers run visits on a points budget with a live tracker, log donations with expiry dates and do stock counts. Managers get reports and expiry alerts.</p>
             <p class="stack">Next.js · Postgres · PIN sign-in</p>
           </article>
 
-          <article class="project">
-            <p class="tag">Disaster relief · Field operations</p>
-            <h3>Field Kitchen Operations Console</h3>
-            <p>A field-kitchen console for disaster-relief deployments feeding 25–50+ volunteers for weeks at a time. It works offline, and it flags allergies loudly instead of letting them slip through.</p>
-            <p class="stack">Next.js · Postgres · Offline PWA</p>
-          </article>
-
-          <article class="project">
+          <article class="card">
             <p class="tag">Marketplace · Automotive</p>
             <h3>Squeeze-In</h3>
-            <p>A DriveX product. Halifax-area repair shops post open bay time and drivers book it online in under a minute. Shops accept by text, drivers get a status link, and admin gets monthly per-shop reports.</p>
+            <p>Our own product. Halifax-area repair shops post open bay time and drivers book it in under a minute. Shops accept by text, drivers get a status link, and the office gets monthly reports per shop.</p>
             <p class="stack">Next.js · Postgres · Twilio · Mapbox</p>
           </article>
 
-          <article class="project">
+          <article class="card">
+            <p class="tag">Fleet · Transportation</p>
+            <h3>Fleet Driver &amp; Vehicle Tracker</h3>
+            <p>For a shuttle fleet: a tablet app for drivers (shift start, pre-trip inspection, trips, breaks, fuel and incidents, with an end-of-shift PDF) and a manager dashboard for the live fleet, staff, maintenance and reports.</p>
+            <p class="stack">React · Express · Postgres</p>
+          </article>
+
+          <article class="card">
             <p class="tag">Legal services · Field work</p>
             <h3>Process Serving Operations</h3>
-            <p>Runs a Nova Scotia process-serving business: jobs, service attempts logged from the field with GPS and photos, affidavits pre-filled from the job, staff permissions, and a client portal with share-only tracking links.</p>
+            <p>Runs a Nova Scotia process-serving business: jobs, service attempts logged on site with GPS and photos, affidavits filled in from the job, staff permissions, and a client portal with tracking links.</p>
             <p class="stack">Next.js · Prisma · Postgres</p>
           </article>
 
-          <article class="project project-cta">
+          <article class="card">
+            <p class="tag">Disaster relief · Field operations</p>
+            <h3>Field Kitchen Operations Console</h3>
+            <p>For relief deployments feeding 25–50+ volunteers for weeks at a time. It keeps working with no signal, and it flags allergies loudly instead of letting them slip through.</p>
+            <p class="stack">Next.js · Postgres · Offline PWA</p>
+          </article>
+
+          <article class="card card-cta">
             <h3>Yours next?</h3>
-            <p>If your team is working from a clipboard, a spreadsheet or a group chat, that's usually where we start.</p>
+            <p>If your crew is working off a clipboard, a whiteboard or a group chat, that's usually where we start.</p>
             <a class="btn btn-primary" href="#contact">Talk to us</a>
           </article>
         </div>
       </div>
     </section>
 
-    <section id="approach" class="section section-alt">
+    <section id="approach" class="section section-white">
       <div class="wrap">
         <header class="section-head">
-          <p class="eyebrow">Approach</p>
-          <h2>How we build</h2>
+          <p class="label">How we work</p>
+          <h2>We come see the job first.</h2>
         </header>
         <div class="principles">
           <div>
-            <h3>Made for the floor, not the boardroom</h3>
-            <p>Big buttons, PIN sign-in and screens that work on a tablet with gloves on. If staff won't use it on a busy shift, it isn't finished.</p>
+            <h3>Made for the floor</h3>
+            <p>Big buttons, PIN sign-in and screens that work on a tablet with gloves on. If your crew won't use it on a busy shift, it isn't finished.</p>
           </div>
           <div>
-            <h3>Works when the network doesn't</h3>
-            <p>Where signal is unreliable, apps keep working offline and sync when they can. No email or SMS required just to sign in.</p>
+            <h3>Works when the signal doesn't</h3>
+            <p>Where coverage is patchy, the app keeps working offline and catches up when it can. Nobody needs an email inbox just to sign in.</p>
           </div>
           <div>
             <h3>You own it</h3>
             <p>Your code lives in your repository and runs on your hosting account. No per-seat licences and no lock-in.</p>
           </div>
           <div>
-            <h3>Fast to ship, easy to change</h3>
-            <p>Modern, boring technology (Next.js, Node and Postgres on Railway), deployed straight from GitHub. Changes go live in minutes.</p>
+            <h3>Easy to change</h3>
+            <p>Plain, proven tools (Next.js, Node and Postgres), deployed straight from GitHub. Boring on purpose, so a change goes live in minutes.</p>
           </div>
         </div>
       </div>
     </section>
 
     <section id="contact" class="section">
-      <div class="wrap contact">
-        <div>
-          <p class="eyebrow">Contact</p>
-          <h2>Let's build the thing your team actually needs.</h2>
-          <p>Tell us what you're tracking today and how. We'll come back with what it would take.</p>
-        </div>
-        <div class="contact-card">
-          <a class="btn btn-primary btn-lg" href="mailto:info@drivexcanada.com?subject=New%20project">info@drivexcanada.com</a>
-          <p class="muted">Based in Nova Scotia, working across Canada.</p>
+      <div class="wrap">
+        <div class="contact">
+          <div>
+            <p class="label">Get in touch</p>
+            <h2>Tell us how the job runs today.</h2>
+            <p>What you're tracking, and how. We'll come back with what it would take.</p>
+          </div>
+          <div class="contact-action">
+            <a class="btn btn-primary btn-lg" href="mailto:info@drivexcanada.com?subject=New%20project">info@drivexcanada.com</a>
+            <p>Based in Nova Scotia, working across Canada.</p>
+          </div>
         </div>
       </div>
     </section>
@@ -144,11 +155,11 @@
 
   <footer class="site-footer">
     <div class="wrap footer-row">
-      <a class="brand brand-sm" href="/" aria-label="DriveX home">
-        <img src="/mark.svg" alt="" width="24" height="24">
-        <span class="wordmark">DRIVE<span>X</span></span>
+      <a class="logo logo-dark" href="/" aria-label="DriveX home">
+        <svg class="logo-mark" viewBox="0 0 200 200" aria-hidden="true"><rect width="200" height="200" rx="40" fill="#F6F1E7"/><line x1="50" y1="50" x2="150" y2="150" stroke="#C8452D" stroke-width="26"/><line x1="50" y1="150" x2="132" y2="68" stroke="#1B2E45" stroke-width="26"/><polygon points="164,36 114,54 146,86" fill="#1B2E45"/></svg>
+        <span class="wordmark">Drive<span>X</span></span>
       </a>
-      <p class="muted">&copy; <span id="year">2026</span> DriveX. Built to run.</p>
+      <p>&copy; <span id="year">2026</span> DriveX. Built to run. Built right here.</p>
     </div>
   </footer>
   <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
