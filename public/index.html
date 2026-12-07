@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DriveX — Software built for the work in front of you</title>
+  <meta name="description" content="DriveX builds practical web apps for Nova Scotia organizations: fleet tracking, food bank inventory, field operations, casino floor logging, process serving and more.">
+  <meta name="theme-color" content="#111111">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta property="og:title" content="DriveX">
+  <meta property="og:description" content="Practical web apps for the people doing the work. Built in Nova Scotia.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="/" aria-label="DriveX home">
+        <img src="/mark.svg" alt="" width="36" height="36">
+        <span class="wordmark">DRIVE<span>X</span></span>
+      </a>
+      <nav aria-label="Main">
+        <a href="#work">Work</a>
+        <a href="#approach">Approach</a>
+        <a href="#contact" class="nav-cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap">
+        <p class="eyebrow">Built in Nova Scotia</p>
+        <h1>Software built for the work <span class="accent">in front of you.</span></h1>
+        <p class="lede">DriveX designs, builds and runs web apps for the people doing the job: on a tablet in a shuttle bus, at a casino cage, in a food bank, or in a field kitchen with no signal.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#work">See the work</a>
+          <a class="btn btn-ghost" href="#contact">Start a project</a>
+        </div>
+        <dl class="stats">
+          <div><dt>6</dt><dd>apps built and shipped</dd></div>
+          <div><dt>1</dt><dd>team, idea to deploy</dd></div>
+          <div><dt>0</dt><dd>per-seat licence fees</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="work" class="section">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow">Work</p>
+          <h2>What we've built</h2>
+          <p>Each one started as a real problem someone was solving with paper, a spreadsheet or a group chat.</p>
+        </header>
+
+        <article class="project project-feature">
+          <div class="project-body">
+            <p class="tag">Operations · Hospitality &amp; gaming</p>
+            <h3>CNS Logger</h3>
+            <p>A tap-to-log app for casino floor staff: jackpots, table fills, personnel removals, 10-14 escorts, drops and ID checks, each recorded in a couple of taps on a post tablet. Managers get a live dashboard with daily totals, saved reports and PDF exports, and control every login and permission themselves.</p>
+            <ul class="facts">
+              <li>Per-post tablet logins, manager and supervisor roles</li>
+              <li>Gaming-day totals that roll over at a set hour</li>
+              <li>PDF reports and automatic backups</li>
+            </ul>
+            <p class="stack">Node.js · PDFKit · Railway</p>
+          </div>
+          <div class="project-media shots">
+            <img src="/img/cns-dashboard.jpg" alt="CNS Logger manager dashboard showing daily totals" loading="lazy" width="1400" height="984">
+            <img class="shot-phone" src="/img/cns-post.jpg" alt="CNS Logger post tablet with large logging buttons" loading="lazy" width="600" height="1022">
+          </div>
+        </article>
+
+        <div class="grid">
+          <article class="project">
+            <p class="tag">Fleet · Transportation</p>
+            <h3>Park N Fly Driver &amp; Vehicle Tracker</h3>
+            <p>A tablet app for shuttle drivers (shift start, pre-trip inspection, trips, breaks, fuel and incidents, with an end-of-shift PDF) and a manager dashboard for the live fleet, staff, maintenance alerts and reports.</p>
+            <p class="stack">React · Express · Postgres</p>
+          </article>
+
+          <article class="project">
+            <p class="tag">Non-profit · Food security</p>
+            <h3>VETS Canada Dartmouth Food Bank</h3>
+            <p>Inventory and client-visit management for a veterans' food bank. Volunteers run visits on a points budget with a live tracker, log donations with expiry dates and run stock counts. Managers get reports and expiry alerts.</p>
+            <p class="stack">Next.js · Postgres · PIN sign-in</p>
+          </article>
+
+          <article class="project">
+            <p class="tag">Disaster relief · Concept build</p>
+            <h3>Field Operations Console</h3>
+            <p>A field-kitchen console for disaster-relief deployments feeding 25–50+ volunteers for weeks at a time. It works offline, and it flags allergies loudly instead of letting them slip through. Themed for Team Rubicon Canada as a concept; not an official Team Rubicon product.</p>
+            <p class="stack">Next.js · Postgres · Offline PWA</p>
+          </article>
+
+          <article class="project">
+            <p class="tag">Marketplace · Automotive</p>
+            <h3>Squeeze-In</h3>
+            <p>A DriveX product. Halifax-area repair shops post open bay time and drivers book it online in under a minute. Shops accept by text, drivers get a status link, and admin gets monthly per-shop reports.</p>
+            <p class="stack">Next.js · Postgres · Twilio · Mapbox</p>
+          </article>
+
+          <article class="project">
+            <p class="tag">Legal services · Field work</p>
+            <h3>Process Serving Operations</h3>
+            <p>Runs a Nova Scotia process-serving business: jobs, service attempts logged from the field with GPS and photos, affidavits pre-filled from the job, staff permissions, and a client portal with share-only tracking links.</p>
+            <p class="stack">Next.js · Prisma · Postgres</p>
+          </article>
+
+          <article class="project project-cta">
+            <h3>Yours next?</h3>
+            <p>If your team is working from a clipboard, a spreadsheet or a group chat, that's usually where we start.</p>
+            <a class="btn btn-primary" href="#contact">Talk to us</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="approach" class="section section-alt">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow">Approach</p>
+          <h2>How we build</h2>
+        </header>
+        <div class="principles">
+          <div>
+            <h3>Made for the floor, not the boardroom</h3>
+            <p>Big buttons, PIN sign-in and screens that work on a tablet with gloves on. If staff won't use it on a busy shift, it isn't finished.</p>
+          </div>
+          <div>
+            <h3>Works when the network doesn't</h3>
+            <p>Where signal is unreliable, apps keep working offline and sync when they can. No email or SMS required just to sign in.</p>
+          </div>
+          <div>
+            <h3>You own it</h3>
+            <p>Your code lives in your repository and runs on your hosting account. No per-seat licences and no lock-in.</p>
+          </div>
+          <div>
+            <h3>Fast to ship, easy to change</h3>
+            <p>Modern, boring technology (Next.js, Node and Postgres on Railway), deployed straight from GitHub. Changes go live in minutes.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="wrap contact">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>Let's build the thing your team actually needs.</h2>
+          <p>Tell us what you're tracking today and how. We'll come back with what it would take.</p>
+        </div>
+        <div class="contact-card">
+          <a class="btn btn-primary btn-lg" href="mailto:info@drivexcanada.com?subject=New%20project">info@drivexcanada.com</a>
+          <p class="muted">Based in Nova Scotia, working across Canada.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <a class="brand brand-sm" href="/" aria-label="DriveX home">
+        <img src="/mark.svg" alt="" width="24" height="24">
+        <span class="wordmark">DRIVE<span>X</span></span>
+      </a>
+      <p class="muted">&copy; <span id="year">2026</span> DriveX. Built to run.</p>
+    </div>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
