@@ -26,7 +26,8 @@ function send(res, status, file) {
   const ext = path.extname(file);
   res.writeHead(status, {
     'Content-Type': TYPES[ext] || 'application/octet-stream',
-    'Cache-Control': ext === '.html' ? 'no-cache' : 'public, max-age=86400',
+    // HTML and CSS revalidate on every visit so a deploy shows up straight away.
+    'Cache-Control': ext === '.html' || ext === '.css' ? 'no-cache' : 'public, max-age=3600',
     'X-Content-Type-Options': 'nosniff',
     'Referrer-Policy': 'strict-origin-when-cross-origin',
   });
