@@ -45,6 +45,7 @@ Every app DriveX builds for someone else carries a small, quiet credit in its fo
 - Muted text colour of the host app, with "DriveX" in bold.
 - Link it to the DriveX website where the app allows external links.
 - Use "Proudly supported by DriveX" for non-profit or donated work (e.g. VETS Canada).
+- Apps DriveX builds for a client do not name that client on the DriveX website unless the client has agreed (currently: VETS Canada).
 - The client's own brand always leads; DriveX never replaces a client's name or logo.
 - In printed reports and PDFs, add "· Powered by DriveX" to the footer line.
 
