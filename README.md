@@ -10,6 +10,13 @@ server.js        static server for Railway or any Node host
 railway.json     Railway start command and health check
 ```
 
+## Restaurant demo
+
+`public/demo/restaurant/` is a working demo of our pickup ordering app at `/demo/restaurant/`. `customer.html` and
+`restaurant.html` are the real app's screens. `demo.js` stands in for its server, in the visitor's browser: no texts are
+sent, nothing is stored, and reloading starts over. The restaurant, menu and phone numbers are made up. Keep real
+clients' names, menus and logos out of it. After changing its files, raise the `?v=` numbers where they are loaded.
+
 ## Run it locally
 
 ```bash

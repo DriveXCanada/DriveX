@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Restaurant ordering demo — DriveX</title>
+  <meta name="description" content="Try our pickup ordering app for restaurants. Place an order on the phone, confirm it on the restaurant screen, and see the texts.">
+  <meta name="theme-color" content="#1B2E45">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+  <link rel="manifest" href="/icons/site.webmanifest">
+  <meta property="og:title" content="Restaurant ordering demo — DriveX">
+  <meta property="og:description" content="Try our pickup ordering app for restaurants. Place an order on the phone, confirm it on the restaurant screen, and see the texts.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://drivexcanada.com/demo/restaurant/">
+  <meta property="og:image" content="https://drivexcanada.com/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/archivo-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css?v=3">
+  <link rel="stylesheet" href="/demo/restaurant/demo.css?v=1">
+  <script src="/demo/restaurant/demo.js?v=1"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="logo" href="/" aria-label="DriveX home">
+        <svg class="logo-mark" viewBox="0 0 200 200" aria-hidden="true"><rect width="200" height="200" rx="40" fill="#1B2E45"/><line x1="50" y1="50" x2="150" y2="150" stroke="#C8452D" stroke-width="26"/><line x1="50" y1="150" x2="132" y2="68" stroke="#F6F1E7" stroke-width="26"/><polygon points="164,36 114,54 146,86" fill="#F6F1E7"/></svg>
+        <span class="wordmark">Drive<span>X</span></span>
+      </a>
+      <nav aria-label="Main">
+        <a href="/#work">Work</a>
+        <a href="/#approach">How we work</a>
+        <a href="/#contact" class="nav-cta">Get in touch</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="demo">
+    <div class="wrap wide">
+      <header class="demo-head">
+        <p class="label">Live demo</p>
+        <h1>Pickup ordering for restaurants</h1>
+        <p class="intro">Play both sides. Order on the customer’s phone, then run that order on the restaurant’s screen. The restaurant is made up, no real texts are sent, and nothing you type leaves this page.</p>
+        <ol>
+          <li><b>Order.</b> On the phone, tap a price, then View your order. The name, number and text boxes are filled in for the demo.</li>
+          <li><b>Confirm.</b> On the restaurant’s screen, pick the minutes and tap Confirm order.</li>
+          <li><b>Finish.</b> Tap Ready for pickup, then Picked up. Each step texts the customer.</li>
+        </ol>
+      </header>
+
+      <div class="views" role="group" aria-label="Choose a screen">
+        <button data-view="customer" aria-pressed="true">Customer</button><button data-view="restaurant" aria-pressed="false">Restaurant</button><button data-view="texts" aria-pressed="false">Texts</button>
+      </div>
+      <div class="stage" id="stage" data-show="customer">
+        <section class="pane customer"><h2>The customer’s phone</h2><iframe id="customer" src="/demo/restaurant/customer.html" title="Demo of the customer website"></iframe></section>
+        <section class="pane restaurant"><h2>The restaurant’s screen</h2><iframe id="restaurant" src="/demo/restaurant/restaurant.html" title="Demo of the restaurant’s order screen"></iframe></section>
+        <section class="pane texts"><h2>Texts the customer gets</h2><div id="inbox" class="inbox" tabindex="0" aria-live="polite"><p id="noTexts" class="none">Place an order and the first text shows up here.</p></div></section>
+      </div>
+      <p class="more"><b>Also try:</b> mark a dish sold out or change a price under Menu, and the phone updates. Or sign out and sign back in as staff to see what they can’t touch. <button id="again" type="button">Start over</button></p>
+
+      <div class="contact demo-contact">
+        <div><h2>Want one for your place?</h2><p>We set it up with your menu, your name and your colours, and you run it from there.</p></div>
+        <div class="contact-action"><a class="btn btn-primary" href="mailto:info@drivexcanada.com?subject=Restaurant%20ordering">Talk to us</a></div>
+      </div>
+    </div>
+    <div id="say" class="say" role="status" hidden></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <a class="logo logo-dark" href="/" aria-label="DriveX home">
+        <svg class="logo-mark" viewBox="0 0 200 200" aria-hidden="true"><rect width="200" height="200" rx="40" fill="#F6F1E7"/><line x1="50" y1="50" x2="150" y2="150" stroke="#C8452D" stroke-width="26"/><line x1="50" y1="150" x2="132" y2="68" stroke="#1B2E45" stroke-width="26"/><polygon points="164,36 114,54 146,86" fill="#1B2E45"/></svg>
+        <span class="wordmark">Drive<span>X</span></span>
+      </a>
+      <p>&copy; <span id="year">2026</span> DriveX. Built to run. Built right here.</p>
+    </div>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

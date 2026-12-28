@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Demo: the customer website</title>
+<link rel="stylesheet" href="base.css?v=1">
+<link rel="stylesheet" href="site.css?v=1">
+</head>
+<body>
+<p id="preview" hidden></p>
+<header class="hero">
+  <div class="wrap">
+    <svg class="bowl" viewBox="0 0 100 80" aria-hidden="true" fill="none" stroke="#f5b85c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 38h84c0 20-14 34-30 36H38C22 72 8 58 8 38z"/><path d="M34 26c-5-6 5-10 0-17M50 26c-5-6 5-10 0-17M66 26c-5-6 5-10 0-17"/></svg>
+    <h1 id="name"></h1>
+    <p class="tag" id="tag"></p>
+    <div class="cta">
+      <button class="btn gold" id="order">Order online for pickup</button>
+      <a class="btn line" href="#menu">View menu</a>
+    </div>
+    <p class="open" id="open"></p>
+  </div>
+</header>
+<main>
+  <section class="info wrap">
+    <div class="about"><h2>Who we are</h2><div id="about"></div></div>
+    <div class="where"><h2>Where we are</h2>
+      <p id="address"></p>
+      <div class="cta"><a class="btn quiet" id="directions" target="_blank" rel="noopener">Get directions</a><a class="btn quiet" id="call"></a></div>
+    </div>
+    <div class="when"><h2>Hours</h2><dl id="hours"></dl></div>
+  </section>
+  <section class="menu" id="menu">
+    <div class="wrap">
+      <h2>Menu</h2>
+      <p class="hint" id="hint"></p>
+    </div>
+    <nav class="jump" id="jump" aria-label="Menu sections"></nav>
+    <div class="wrap" id="dishes"></div>
+  </section>
+</main>
+<footer><div class="wrap"><p id="foot"></p><p class="powered">Powered by DriveX</p></div></footer>
+
+<div class="bar" id="bar" hidden><button class="btn gold" id="barBtn"></button></div>
+
+<dialog id="cart" aria-labelledby="cartTitle"><form id="form" novalidate>
+  <div class="top"><h2 id="cartTitle">Your pickup order</h2><button type="button" class="btn quiet" data-close>Close</button></div>
+  <ul id="lines"></ul>
+  <dl id="totals"></dl>
+  <label class="field"><span>Name for the order</span><input name="name" value="Sam Sample" autocomplete="off" maxlength="60"></label>
+  <label class="field"><span>Mobile number</span><input name="phone" type="tel" inputmode="tel" value="902-555-0142" autocomplete="off" maxlength="20"><small>We call this number if there is a question about your order.</small></label>
+  <fieldset class="consent"><legend>Texts (optional)</legend>
+    <label><input type="checkbox" name="textOk" checked><span>Text me about this order. <span id="textName"></span> will send up to 4 texts: received, confirmed, ready for pickup, or a change to the order.</span></label>
+    <label><input type="checkbox" name="reviewOk" checked><span>Text me one thank-you after pickup, with a link to leave a Google review.</span></label>
+    <small>Message and data rates may apply. Reply STOP to opt out or HELP for help. You can order without texts.</small>
+    <small id="textNote"></small>
+  </fieldset>
+  <label class="field"><span>Notes for the kitchen (optional)</span><textarea name="note" maxlength="300" rows="2"></textarea><small id="allergy"></small></label>
+  <p class="error" id="formError" role="alert"></p>
+  <button class="btn gold wide" id="place"></button>
+  <p class="help center">Pay when you pick up.</p>
+</form></dialog>
+
+<dialog id="track" aria-labelledby="trackTitle"><div class="top"><h2 id="trackTitle"></h2><button type="button" class="btn quiet" data-close>Close</button></div><div id="trackBody" aria-live="polite"></div></dialog>
+
+<script src="frame.js?v=1"></script>
+<script src="site.js?v=1" type="module"></script>
+</body>
+</html>

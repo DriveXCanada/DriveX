@@ -1,0 +1,29 @@
+@font-face { font-family: Fraunces; font-weight: 100 900; src: url(/fonts/fraunces.woff2) format('woff2'); font-display: swap; }
+@font-face { font-family: Archivo; font-weight: 400; src: url(/fonts/archivo-400.woff2) format('woff2'); font-display: swap; }
+@font-face { font-family: Archivo; font-weight: 600; src: url(/fonts/archivo-600.woff2) format('woff2'); font-display: swap; }
+:root { --brand: #1f5a43; --deep: #143a2c; --gold: #f5b85c; --mist: #eff3ef; --line: #cfcfcc; --ink: #1a1a1a; --soft: #595959; --red: #a8160f; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; font: 400 1.0625rem/1.5 Archivo, system-ui, sans-serif; color: var(--ink); background: #fff; }
+h1, h2, h3, p, ul, dl, dd { margin: 0; padding: 0; }
+ul { list-style: none; }
+h1, h2, h3 { font-family: Fraunces, Georgia, serif; font-weight: 700; line-height: 1.05; text-wrap: balance; }
+a { color: inherit; text-underline-offset: .2em; }
+button, input, textarea, select { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; box-shadow: 0 0 0 2px var(--deep); }
+[hidden] { display: none !important; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 3rem; padding: .6rem 1.25rem; border: 2px solid var(--brand); border-radius: 6px; background: var(--brand); color: #fff; font-weight: 600; text-decoration: none; text-align: center; }
+.btn.gold { background: var(--gold); border-color: var(--gold); color: var(--deep); }
+.btn.line { background: transparent; color: inherit; border-color: currentColor; }
+.btn.quiet { background: transparent; color: var(--brand); border-color: var(--line); }
+.btn.danger { background: transparent; color: var(--red); border-color: var(--line); }
+.btn:disabled { opacity: .55; cursor: default; }
+.field { display: block; margin-top: 1rem; }
+.field > span { display: block; font-weight: 600; margin-bottom: .25rem; }
+.field small, .help { color: var(--soft); font-size: .9375rem; display: block; }
+input:not([type=checkbox]), textarea, select { width: 100%; min-height: 3rem; padding: .55rem .75rem; border: 1.5px solid #85857f; border-radius: 6px; background: #fff; }
+textarea { min-height: 5.5rem; resize: vertical; }
+.error { color: var(--red); font-weight: 600; margin-top: .75rem; }
+.error:empty { display: none; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }

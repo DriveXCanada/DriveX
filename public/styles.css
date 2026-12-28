@@ -112,6 +112,13 @@ nav .nav-cta:hover { background: var(--dx-navy); color: var(--dx-white); }
 .card-cta { background: transparent; box-shadow: none; border: 1.5px dashed var(--dx-sand); justify-content: center; }
 .card-cta .btn { align-self: flex-start; margin-top: 8px; }
 
+/* Featured demo */
+.feature { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 36px; align-items: center; margin-bottom: 24px; }
+.feature > div { display: grid; gap: 12px; justify-items: start; }
+.feature h3 { font-size: 30px; }
+.feature .btn { margin-top: 8px; }
+.feature-shot img { display: block; width: 100%; height: auto; border: 1px solid var(--dx-sand); border-radius: 6px; }
+
 /* Principles */
 .principles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px 64px; }
 .principles h3 { font-size: 24px; margin-bottom: 8px; }
@@ -135,7 +142,7 @@ nav .nav-cta:hover { background: var(--dx-navy); color: var(--dx-white); }
 
 @media (max-width: 960px) {
   .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .contact { grid-template-columns: minmax(0, 1fr); }
+  .contact, .feature { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 640px) {
   .wrap { width: min(1160px, 100% - 32px); }

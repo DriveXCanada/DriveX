@@ -1,0 +1,38 @@
+/* The page around the two demo screens. DriveX styles come from /styles.css. */
+.demo { padding: 48px 0 72px; }
+.wrap.wide { width: min(1400px, 100% - 48px); }
+.demo-head { max-width: 860px; }
+.demo h1 { font-size: clamp(36px, 3vw + 1rem, 52px); }
+.demo .intro { margin-top: 14px; font-size: 18px; color: var(--dx-slate); }
+.demo ol { margin: 20px 0 0; padding-left: 22px; }
+.demo li { margin-top: 6px; }
+.demo b { font-weight: 600; }
+.stage { --h: clamp(560px, 100vh - 150px, 800px); display: grid; grid-template-columns: 390px minmax(0, 1fr); grid-template-rows: auto 1fr; gap: 24px 32px; margin-top: 32px; }
+.pane h2 { font-family: var(--dx-font-sans); font-size: 16px; letter-spacing: 0; margin-bottom: 10px; }
+.pane iframe { display: block; width: 100%; border: 0; background: var(--dx-white); }
+.customer { grid-row: 1 / 3; }
+.customer iframe { height: var(--h); border: 8px solid var(--dx-charcoal); border-radius: 32px; }
+.restaurant iframe { height: calc(var(--h) - 234px); border: 8px solid var(--dx-charcoal); border-radius: 16px; }
+.inbox { height: 200px; overflow-y: auto; display: grid; gap: 8px; align-content: start; background: var(--dx-white); border: 1px solid var(--dx-sand); border-radius: 10px; padding: 14px; }
+.inbox p { background: #e9e9eb; border-radius: 16px; padding: 9px 14px; max-width: 62ch; font-size: 15px; line-height: 1.45; overflow-wrap: anywhere; }
+.inbox .none { background: none; padding: 0; color: var(--dx-slate); }
+.views { display: none; }
+.more { margin-top: 24px; max-width: 80ch; }
+.more button { font: inherit; font-weight: 600; color: var(--dx-lobster-600); background: none; border: 0; padding: 8px 4px; text-decoration: underline; cursor: pointer; }
+.demo-contact { margin-top: 48px; padding: 36px 40px; }
+.demo-contact h2 { font-size: 34px; }
+.say { position: fixed; z-index: 9; left: 50%; bottom: 24px; transform: translateX(-50%); background: var(--dx-navy); color: var(--dx-white); padding: 12px 20px; border-radius: 6px; max-width: calc(100% - 32px); }
+[hidden] { display: none !important; }
+@media (max-width: 1020px) {
+  .views { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-top: 24px; position: sticky; top: 72px; z-index: 4; background: var(--dx-cream); padding: 8px 0; }
+  .views button { position: relative; font: inherit; font-weight: 600; min-height: 48px; border: 1.5px solid var(--dx-navy); border-radius: 6px; background: none; color: var(--dx-navy); cursor: pointer; }
+  .views [aria-pressed=true] { background: var(--dx-navy); color: var(--dx-white); }
+  .views .dot::after { content: ''; position: absolute; top: 6px; right: 6px; width: 10px; height: 10px; border-radius: 50%; background: var(--dx-lobster); }
+  .stage { display: block; margin-top: 12px; }
+  .stage .pane { display: none; }
+  .stage[data-show=customer] .customer, .stage[data-show=restaurant] .restaurant, .stage[data-show=texts] .texts { display: block; }
+  .customer iframe, .restaurant iframe { height: min(720px, 78vh); border-width: 5px; border-radius: 20px; }
+  .customer { max-width: 430px; margin-inline: auto; }
+  .inbox { height: auto; min-height: 220px; }
+}
+@media (max-width: 640px) { .wrap.wide { width: calc(100% - 32px); } .demo-contact { padding: 28px 24px; } }

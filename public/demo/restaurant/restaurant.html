@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Demo: the restaurant screen</title>
+<link rel="stylesheet" href="base.css?v=1">
+<link rel="stylesheet" href="admin.css?v=1">
+</head>
+<body>
+<main id="door" hidden><form id="doorForm" class="door">
+  <h1 id="doorTitle"></h1><p id="doorHelp"></p>
+  <label class="field" id="codeField"><span>Setup code</span><input name="code" autocomplete="off"></label>
+  <label class="field"><span>Username</span><input name="username" autocomplete="username" autocapitalize="none" maxlength="40"></label>
+  <label class="field"><span>Password</span><input name="password" type="password" maxlength="200"></label>
+  <p class="error" role="alert"></p>
+  <button class="btn wide" id="doorBtn"></button>
+  <button type="button" class="btn quiet wide" id="doorSwap"></button>
+</form></main>
+
+<div id="app" hidden>
+  <header class="head">
+    <nav aria-label="Admin"><button data-tab="orders">Orders</button><button data-tab="menu">Menu</button><button data-tab="settings">Settings</button></nav>
+    <div class="links"><button id="signOut">Sign out</button></div>
+  </header>
+  <div id="alerts" role="status"></div>
+  <main id="view"></main>
+</div>
+<p class="powered">Powered by DriveX</p>
+<dialog id="dlg"></dialog>
+<div id="toast" role="status" hidden></div>
+<script src="frame.js?v=1"></script>
+<script src="admin.js?v=1" type="module"></script>
+</body>
+</html>
