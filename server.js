@@ -22,16 +22,34 @@ const TYPES = {
   '.txt': 'text/plain; charset=utf-8',
 };
 
-function send(res, status, file) {
+// Link previews (og:image, og:url) need absolute URLs on the domain the visitor used.
+// Pages are written with https://drivexcanada.com; swap in the request's host when it is
+// one of ours (apex, www, or a Railway domain) so previews work on every address.
+const CANONICAL = 'https://drivexcanada.com';
+const OUR_HOST = /^(?:www\.)?drivexcanada\.com$|^[a-z0-9-]+\.up\.railway\.app$/i;
+
+function send(req, res, status, file) {
   const ext = path.extname(file);
-  res.writeHead(status, {
+  const headers = {
     'Content-Type': TYPES[ext] || 'application/octet-stream',
     // HTML and CSS revalidate on every visit so a deploy shows up straight away.
     'Cache-Control': ext === '.html' || ext === '.css' ? 'no-cache' : 'public, max-age=3600',
     'X-Content-Type-Options': 'nosniff',
     'Referrer-Policy': 'strict-origin-when-cross-origin',
+  };
+  if (ext !== '.html') {
+    res.writeHead(status, headers);
+    if (req.method === 'HEAD') return res.end();
+    return fs.createReadStream(file).pipe(res);
+  }
+  fs.readFile(file, 'utf8', (err, html) => {
+    if (err) return res.writeHead(500).end();
+    const host = String(req.headers['x-forwarded-host'] || req.headers.host || '').split(',')[0].trim().replace(/:\d+$/, '');
+    if (OUR_HOST.test(host)) html = html.split(CANONICAL).join(`https://${host.toLowerCase()}`);
+    const body = Buffer.from(html, 'utf8');
+    res.writeHead(status, { ...headers, 'Content-Length': body.length });
+    res.end(req.method === 'HEAD' ? undefined : body);
   });
-  fs.createReadStream(file).pipe(res);
 }
 
 http.createServer((req, res) => {
@@ -58,8 +76,8 @@ http.createServer((req, res) => {
   fs.stat(file, (err, stat) => {
     if (!err && stat.isDirectory()) file = path.join(file, 'index.html');
     fs.stat(file, (err2, stat2) => {
-      if (err2 || !stat2.isFile()) return send(res, 404, path.join(ROOT, '404.html'));
-      send(res, 200, file);
+      if (err2 || !stat2.isFile()) return send(req, res, 404, path.join(ROOT, '404.html'));
+      send(req, res, 200, file);
     });
   });
 }).listen(PORT, () => console.log(`DriveX site on http://localhost:${PORT}`));
