@@ -44,3 +44,7 @@ Netlify or Cloudflare Pages by pointing them at the `public` folder.
   site makes no requests to Google.
 - **Share image** is `public/og.png` (1200×630).
 - **Screenshots**, if you add any, go in `public/img/`. Keep them under ~200 KB.
+
+## Licence
+
+Copyright © 2026 DriveX. All rights reserved. See [LICENSE](LICENSE). Fonts in `public/fonts/` are under the SIL Open Font License.
